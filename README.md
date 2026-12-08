@@ -7,7 +7,7 @@ Estudante do 3º ano do **Técnico Integrado em Desenvolvimento de Sistemas** no
 | Projeto | Sobre | Tecnologias |
 |---|---|---|
 | **Bi-Reader** | Sistema que lê as fichas de manutenção em PDF com IA e organiza os dados para o lançamento no ERP da usina. Uso interno. | Python, API do Gemini |
-| **BioCast** | Biomaterial biodegradável para imobilização ortopédica feito com pó de cascas de marisco. Campeão estadual e finalista nacional do Desafio Liga Jovem 4 (DLJ4), do Sebrae. | Pesquisa aplicada, prototipagem |
+| **BioCast** | Biomaterial biodegradável para imobilização ortopédica feito com pó de cascas de marisco. Campeão estadual e 2º lugar nacional (Categoria Educação Profissional) do Desafio Liga Jovem 4 (DLJ4), do Sebrae. | Pesquisa aplicada, prototipagem |
 | **Aeris** | Exaustor portátil com tripla filtragem (ciclone, HEPA e carvão ativado) e baterias 18650. Cuidei da parte elétrica e da montagem. Campeão estadual e semifinalista nacional do Desafio Liga Jovem 3 (DLJ3), do Sebrae. | Eletrônica, BMS, impressão 3D |
 | **Robô seguidor de linha** | 1º lugar na RoboBASE, categoria LEGO, na ERBASE 2026. | LEGO SPIKE Prime |
 | **Hidroponia automatizada** | Horta hidropônica com sensores de nível, fluxo e TDS controlada por microcontrolador. Em construção. | Arduino Mega, ESP32-S3 |
@@ -25,7 +25,7 @@ Python · Java · SQL · Arduino · ESP32 · LEGO SPIKE Prime e EV3 · Impressã
 
 ## 🏆 Destaques
 
-- Bicampeão estadual do Desafio Liga Jovem (Sebrae): DLJ3 (2025) com o Aeris e DLJ4 (2026) com o BioCast, finalista nacional
+- Bicampeão estadual do Desafio Liga Jovem (Sebrae): DLJ3 (2025) com o Aeris e DLJ4 (2026) com o BioCast, 2º lugar nacional na Categoria Educação Profissional
 - 1º lugar na RoboBASE (ERBASE 2026)
 - Monitor voluntário do Espaço Inovador IFMaker (720 h em 2024)
 - Staff do CSBC 2025
